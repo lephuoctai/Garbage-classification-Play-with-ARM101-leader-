@@ -4,6 +4,14 @@ Hai người chơi điều khiển hai tay robot trong 30 giây để phân lo�
 
 ![Hai tay robot và băng chuyền trong Sort Duo 3D](preview.png)
 
+## Hình ảnh trong game
+
+| Chọn món trên băng chuyền | Đưa món về đúng thùng |
+|:---:|:---:|
+| [![Vòng ngắm xanh và cam báo món trong tầm gắp](docs/images/aim.png)](docs/images/aim.png) | [![Tay xanh giữ sắt vụn, tay cam giữ giấy](docs/images/sorting.png)](docs/images/sorting.png) |
+
+Nhấn vào ảnh để xem toàn màn hình. Các ảnh minh họa được chụp trong game ở chế độ bàn phím.
+
 ## Chạy trên Windows
 
 1. Cài Node.js 22 và Chrome hỗ trợ WebGL 2. Nếu dùng robot, cài thêm PowerShell 7 và kiểm tra lệnh `pwsh` có trong PATH.
@@ -25,6 +33,8 @@ Thư viện 3D và mô hình đã có trong repo. Chỉ cần cài gói npm nế
 Space bắt đầu hoặc chơi lại. Bàn phím sử dụng động học nghịch. Nếu một món vượt tầm với, chờ món tiếp theo. Có thể kết hợp một tay thật với một bàn phím.
 
 ## Sync hai tay SO-101
+
+![Bảng điều khiển chọn cổng COM và đồng bộ hai tay SO-101](docs/images/controls.png)
 
 Mỗi tay là một bộ điều khiển riêng. Cả hai chơi trên cùng màn hình, không gửi lệnh bám, di chuyển hoặc đổi torque. Chỉ dùng tay có thể di chuyển tự do. Không ép chặn, không cố xoay khớp đang giữ.
 
