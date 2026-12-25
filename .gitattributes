@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.stl binary
+*.png binary
+vendor/** -text -diff
+LICENSE-SO101.txt -text

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sort Duo • Xưởng phân loại</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<main>
+<header><strong><i>❯❯</i> SORT <em>DUO</em></strong><span>XƯỞNG PHÂN LOẠI</span><button id="reference">Xem tư thế Sync</button><button id="settings" style="margin-left:0">⚙　Điều khiển</button></header>
+<section>
+<canvas id="world" width="1440" height="804" aria-label="Băng chuyền 3D và hai tay gắp SO-101"></canvas>
+<canvas id="hud" width="1440" height="804"></canvas>
+<div id="action"><b id="message"></b><button id="start">▶　Bắt đầu</button></div>
+</section>
+<footer><div><b>01</b> <span id="left"></span></div><small>Đúng +1　·　Sai 0</small><div><b>02</b> <span id="right"></span></div></footer>
+<dialog><h2>Điều khiển tay gắp</h2>
+<p>Chọn một COM cho mỗi tay SO-101. Sáu giá trị theo thứ tự đế, vai, khuỷu, gập cổ tay, xoay cổ tay và kẹp. Game chỉ đọc vị trí. Dùng bàn phím có thể xoay cổ tay bằng Q / E hoặc phím dấu phẩy / dấu chấm.</p>
+<article></article>
+<button id="both">Sync cả hai</button> <button id="direction">Nhận chiều cả hai</button>
+<p>1. Theo mốc SP041, xoay đế theo chiều kim đồng hồ, hạ vai về sau, gập khuỷu, ngửa cổ tay, xoay cổ tay theo chiều kim đồng hồ nhìn từ kẹp về cổ tay, mở kẹp. Giữ yên ở cuối hành trình rồi Sync. Không ép khớp hoặc vặn servo đang giữ.</p>
+<p>2. Đưa cả 6 khớp rời mốc 2–90°, giữ yên rồi chọn Nhận chiều. Kiểm tra từng tay trước khi chơi.</p>
+<button id="scan">Quét COM</button> <button id="close">Xong</button></dialog>
+</main><script type="module" src="game.mjs"></script></html>

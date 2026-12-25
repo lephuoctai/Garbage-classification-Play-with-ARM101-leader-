@@ -1,0 +1,14 @@
+/project.json
+/node_modules/
+/outputs/
+/test-results/
+/playwright-report/
+.env
+.env.*
+*.log
+*.local
+*.zip
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

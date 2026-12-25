@@ -1,0 +1,15 @@
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at center,#1c343e,#080f17 85%);color:#ecf6ff;font:16px 'Segoe UI',sans-serif;min-height:100vh;display:grid;place-items:center}
+main{width:min(96vw,151vh,1520px);container-type:inline-size}header,footer,footer div{display:flex;align-items:center;gap:1.4cqw}header,footer{height:6.4cqw}
+strong{font:italic 1000 2.65cqw 'Arial Black',sans-serif;letter-spacing:-.15cqw}
+i,em{color:#d8fb57}i{font-size:2.2cqw;letter-spacing:-.65cqw;margin-right:.65cqw}
+header span{font-size:1cqw;letter-spacing:.19cqw;color:#96abb8;border-left:1px solid #485d69;padding-left:1.4cqw;font-weight:700}
+button,select{cursor:pointer;color:white;background:#1a2a35;border:1px solid #39505d;border-radius:9px;font:600 15px 'Segoe UI';padding:9px 15px}
+button:hover{filter:brightness(1.25)}header button{margin-left:auto;font-size:1.18cqw;padding:.65cqw 1.25cqw}
+section{position:relative}canvas{display:block;width:100%;border-radius:1.4cqw;box-shadow:0 0 0 2px #445661,0 15px 38px #0006}
+#action{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);text-align:center}
+#message{display:block;font-size:1.55cqw;text-shadow:0 2px 6px black;margin-bottom:.6cqw}
+#start,#close{background:#d8fb57;color:#152011;border:none;font-weight:800}
+#start{font-size:1.6cqw;padding:1cqw 3cqw;border-radius:.85cqw;box-shadow:0 .34cqw #77962b,0 .65cqw 1cqw #0006}
+footer{justify-content:space-between;font-size:1.27cqw;color:#ccdae1}footer div{gap:1cqw}footer b{background:#163751;color:#5bc1ff;padding:.35cqw .7cqw;border-radius:5px}footer div:last-child b{background:#422b21;color:#ff9956}small{color:#9cb1bc;font-size:1.2cqw}
+dialog{max-width:min(620px,95vw);background:#11222e;color:white;border:1px solid #405866;border-radius:18px;padding:25px}dialog::backdrop{background:#020912bb}p{line-height:1.55;color:#c0d6df}article div{margin:12px 0}output{display:block;margin:5px;color:#dafb82}button:disabled{opacity:.45}h2{margin:0}
+#hud{position:absolute;inset:0;pointer-events:none;box-shadow:none}#world{aspect-ratio:1200/670}dialog{max-height:93vh}output{font-size:14px}#action{bottom:3%}#message{background:#101e29dd;border-radius:8px}

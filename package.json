@@ -1,0 +1,12 @@
+{
+  "name": "sort-duo-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Two-player 3D sorting game with SO-101 leader arms or a keyboard",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs --open",
+    "test": "pwsh -NoProfile -File test-reader.ps1 && node check.cjs"
+  },
+  "devDependencies": { "playwright": "1.62.1" }
+}
