@@ -6,6 +6,10 @@ Hai người chơi điều khiển hai tay robot trong 30 giây để phân lo�
 
 ## Hình ảnh trong game
 
+https://github.com/user-attachments/assets/dc1b3b3c-7e7a-40b5-a594-07254e5ae87c
+
+https://github.com/user-attachments/assets/6adfadca-3ff8-48df-ada7-1c9ee3954561
+
 | Chọn món trên băng chuyền | Đưa món về đúng thùng |
 |:---:|:---:|
 | [![Vòng ngắm xanh và cam báo món trong tầm gắp](docs/images/aim.png)](docs/images/aim.png) | [![Tay xanh giữ sắt vụn, tay cam giữ giấy](docs/images/sorting.png)](docs/images/sorting.png) |
